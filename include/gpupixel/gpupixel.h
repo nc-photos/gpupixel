@@ -77,6 +77,7 @@
 #include "gpupixel/filter/sphere_refraction_filter.h"
 #include "gpupixel/filter/tint_filter.h"
 #include "gpupixel/filter/toon_filter.h"
+#include "gpupixel/filter/toon2_filter.h"
 #include "gpupixel/filter/weak_pixel_inclusion_filter.h"
 #include "gpupixel/filter/white_balance_filter.h"
 
