@@ -72,6 +72,7 @@
 #include "gpupixel/filter/single_component_gaussian_blur_filter.h"
 #include "gpupixel/filter/single_component_gaussian_blur_mono_filter.h"
 #include "gpupixel/filter/sketch_filter.h"
+#include "gpupixel/filter/sketch2_filter.h"
 #include "gpupixel/filter/smooth_toon_filter.h"
 #include "gpupixel/filter/sobel_edge_detection_filter.h"
 #include "gpupixel/filter/sphere_refraction_filter.h"

@@ -82,7 +82,8 @@ set(common_source_files
     ${CMAKE_CURRENT_SOURCE_DIR}/filter/smooth_toon_filter.cc
     ${CMAKE_CURRENT_SOURCE_DIR}/filter/tint_filter.cc
     ${CMAKE_CURRENT_SOURCE_DIR}/filter/levels_filter.cc
-    ${CMAKE_CURRENT_SOURCE_DIR}/filter/toon2_filter.cc)
+    ${CMAKE_CURRENT_SOURCE_DIR}/filter/toon2_filter.cc
+    ${CMAKE_CURRENT_SOURCE_DIR}/filter/sketch2_filter.cc)
 
 # Add face detection source files based on options
 if(GPUPIXEL_ENABLE_FACE_DETECTOR)
@@ -194,7 +195,8 @@ set(public_filter_header_files
     ${PROJECT_SOURCE_DIR}/include/gpupixel/filter/pixellation_filter.h
     ${PROJECT_SOURCE_DIR}/include/gpupixel/filter/tint_filter.h
     ${PROJECT_SOURCE_DIR}/include/gpupixel/filter/levels_filter.h
-    ${PROJECT_SOURCE_DIR}/include/gpupixel/filter/toon2_filter.h)
+    ${PROJECT_SOURCE_DIR}/include/gpupixel/filter/toon2_filter.h
+    ${PROJECT_SOURCE_DIR}/include/gpupixel/filter/sketch2_filter.h)
 
 set(internal_core_header_files
     ${CMAKE_CURRENT_SOURCE_DIR}/core/gpupixel_program.h
